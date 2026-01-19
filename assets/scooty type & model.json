@@ -1,0 +1,228 @@
+{
+  "scooterTypes": [
+    {
+      "id": "a",
+      "type": "Petrol Scooter",
+      "description": "Petrol engine powered scooters for daily commuting",
+      "models": [
+        {
+         "id": "a1", 
+         "brand": "Honda", 
+         "model": "Activa 6G",
+         "engine_cc":109.5, 
+         "mileage_kmpl": 59.5,
+         "fuel_tank_litre": 5.3,
+         "top_speed_kmph": 85 
+        },
+        { 
+         "id": "a2",
+         "brand": "Honda",
+         "model": "Activa 125",
+         "engine_cc": 123.92,
+         "mileage_kmpl": 47,
+         "fuel_tank_litre": 5.3,
+         "top_speed_kmph": 90
+        },
+        {
+         "id": "a3",  
+         "brand": "TVS", 
+         "model": "Jupiter",
+         "engine_cc": 113.3,
+         "mileage_kmpl": 48,
+         "fuel_tank_litre": 5.1,
+         "top_speed_kmph": 82
+        },
+        { 
+         "id": "a4",
+         "brand": "TVS", 
+         "model": "Jupiter 125",
+         "engine_cc": 124.8,
+         "mileage_kmpl": 57.27,
+         "fuel_tank_litre": 5.1,
+         "top_speed_kmph": 95
+        },
+        { 
+         "id": "a5",
+         "brand": "TVS", 
+         "model": "NTORQ 125",
+         "engine_cc": 124.8,
+         "mileage_kmpl": 48.5,
+         "fuel_tank_litre": 5.8,
+         "top_speed_kmph": 95
+        },
+        { 
+         "id": "a6", 
+         "brand": "Suzuki", 
+         "model": "Access 125", 
+         "engine_cc": 124,
+         "mileage_kmpl": 45,
+         "fuel_tank_litre": 5.3,
+         "top_speed_kmph": 90
+        },
+        { 
+         "id": "a7",
+         "brand": "Yamaha", 
+         "model": "Fascino 125", 
+         "engine_cc": 125,
+         "mileage_kmpl": 68.75,
+         "fuel_tank_litre": 5.2,
+         "top_speed_kmph": 90
+        },
+        { 
+         "id": "a8", 
+         "brand": "Yamaha", 
+         "model": "Ray ZR 125",
+         "engine_cc": 125,
+         "mileage_kmpl": 66,
+         "fuel_tank_litre": 5.2,
+         "top_speed_kmph": 91
+        },
+        { 
+         "id": "a9",
+         "brand": "Hero",
+         "model": "Xoom",
+         "engine_cc": 110.9,
+         "mileage_kmpl": 53.4,
+         "fuel_tank_litre": 5.2,
+         "top_speed_kmph": 87
+        },
+        {
+         "id": "a10", 
+         "brand": "Hero", 
+         "model": "Xoom 125",
+         "engine_cc": 124.6,
+         "mileage_kmpl": 52.8,
+         "fuel_tank_litre": 5.0,
+         "top_speed_kmph": 95
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "type": "Electric Scooter",
+      "description": "Battery powered electric scooters for eco-friendly city ride",
+      "models": [
+        {
+         "id": "b1", 
+         "brand": "TVS",  
+         "model": "iQube", 
+         "battery_kWh": 2.2,
+         "range_km": 94, 
+         "chargingTime_Hr": 2.75,
+         "topSpeed_kmph": 75
+        },
+        {
+         "id": "b2", 
+         "brand": "Ather", 
+         "model": "450X", 
+         "battery_kWh": 2.9,
+         "range_km": 126,
+         "chargingTime_Hr": 4.3,
+         "topSpeed_kmph": 90
+        },
+        { 
+         "id": "b3", 
+         "brand": "Ather", 
+         "model": "Rizta Z", 
+         "battery_kWh": 2.9,
+         "range_km": 123,
+         "chargingTime_Hr":8.3, 
+         "topSpeed_kmph": 80
+        },
+        { 
+         "id": "b4",
+         "brand": "Bajaj", 
+         "model": "Chetak EV",
+         "battery_kWh": 2.5,
+         "range_km": 113,
+         "chargingTime_Hr": 2.4,
+         "topSpeed_kmph": 55
+        },
+        { 
+         "id": "b5", 
+         "brand": "Ola",
+         "model": "S1 Pro",
+         "battery_kWh": 4,
+         "range_km": 195,
+         "chargingTime_Hr": 6.5,
+         "topSpeed_kmph": 120
+        },
+        { 
+         "id": "b6", 
+         "brand": "Ola",  
+         "model": "S1 X", 
+         "battery_kWh": 2,
+         "range_km": 108,
+         "chargingTime_Hr": 5,
+         "topSpeed_kmph": 101
+        },
+        { 
+         "id": "b7",  
+         "brand": "Hero", 
+         "model": "VIDA V1 Plus", 
+         "battery_kWh": 3.44,  
+         "range_km": 143,
+         "chargingTime_Hr": 5.25,
+         "topSpeed_kmph": 80
+   }
+      ]
+    },
+    {
+      "id": "c",
+      "type": "Performance Scooter",
+      "description": "High power scooters for speed and sporty riding",
+      "models": [
+        { 
+         "id": "c1", 
+         "brand": "Yamaha", 
+         "model": "Aerox 155",
+         "engine_cc": 155, 
+         "top_speed_kmph": 120,
+         "acceleration_0to60sec": 6.26
+        },
+        {
+         "id": "c2", 
+         "brand": "TVS", 
+         "model": "NTORQ Race XP", 
+         "engine_cc": 124.8,
+         "top_speed_kmph": 98,
+         "acceleration_0to60sec": 8.6
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "type": "Budget Scooter",
+      "description": "Affordable scooters for beginners and students",
+      "models": [
+        { 
+         "id": "d1",
+         "brand": "Hero",
+         "model": "Pleasure Plus",
+         "fuel_type": "petrol",
+         "engine_cc": 110.9,
+         "mileage_kmpl": 50,
+         "top_speed_kmph": 75
+        },
+        { 
+         "id": "d2",
+         "brand": "Ampere",
+         "model": "Reo",
+         "battery_kWh": 1.3,
+         "range_km": 70,
+         "chargingTime_Hr": 4,
+         "topSpeed_kmph": 25
+        },
+        { 
+         "id": "d3",
+         "brand": "Yakuza", 
+         "model": "Neu", 
+         "battery_kWh": 2.58,
+         "range_km": 55,
+         "chargingTime_Hr": 6,
+         "topSpeed_kmph": 25
+        } 
+      ]
+    }
+  ]
+}

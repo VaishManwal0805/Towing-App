@@ -38,7 +38,7 @@ export default function BottomNavBar() {
 
         {/* Receipts */}
         <Pressable
-          onPress={() => navigation.navigate("Receipts")}
+          onPress={() => navigation.navigate("ParkingGuidelines")}
           style={styles.IconBehave}
           android_ripple={{ borderless: true, radius: 50 }}
         >
@@ -68,7 +68,7 @@ const styles = StyleSheet.create({
   },
   NavBar: {
     flexDirection: "row",
-    backgroundColor: "#000",
+    backgroundColor: "#0a0238ff",
     width: "100%",
     height: 60,
     // borderRadius: 30,

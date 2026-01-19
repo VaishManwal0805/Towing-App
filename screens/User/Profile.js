@@ -8,7 +8,7 @@ import {
   ScrollView,
 } from "react-native";
 import { Ionicons, MaterialIcons } from "@expo/vector-icons";
-import BottomNavBar from "../components/BottomNavbar";
+import BottomNavBar from "../../components/BottomNavbar";
 
 export default function ProfileScreen() {
   return (
